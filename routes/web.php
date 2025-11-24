@@ -7,6 +7,7 @@ use App\Http\Controllers\UserController;
 use App\Http\Controllers\RentersController;
 use App\Http\Controllers\PropertyController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\TransactionController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -49,5 +50,8 @@ Route::middleware('checkLogin')->group(function(){
 
     // bills
     Route::get('bills', [BillController::class, 'index'])->name('bills');
+
+    // transaction
+    Route::get('transaction', [TransactionController::class, 'index'])->name('transaction');
 });
 
