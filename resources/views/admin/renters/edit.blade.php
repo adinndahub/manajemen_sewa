@@ -11,12 +11,10 @@
         <div class="card-body">
             <form id="form-renter-edit" action="{{ route('rentersUpdate', $renter->id) }}" method="POST">
                 @csrf
-                @method('PUT')
-
                 <div class="row mb-2">
                     <div class="col-12">
                         <label>Tenant Owner <span class="text-danger">*</span></label>
-                        <select name="user" class="form-control @error('user') is-invalid @enderror" required>
+                        <select name="user_id" class="form-control @error('user_id') is-invalid @enderror" required>
                             <option value="">-- Select Tenant --</option>
                             @foreach ($users as $user)
                                 <option value="{{ $user->id }}" {{ $renter->user_id == $user->id ? 'selected' : '' }}>
