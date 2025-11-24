@@ -44,5 +44,6 @@ Route::middleware('checkLogin')->group(function(){
     Route::post('renters/store', [RentersController::class, 'store'])->name('rentersStore');
     Route::get('renters/edit/{id}', [RentersController::class, 'edit'])->name('rentersEdit');
     Route::post('renters/update/{id}', [RentersController::class, 'update'])->name('rentersUpdate');
+    Route::delete('renters/destroy/{id}', [RentersController::class, 'destroy'])->name('rentersDestroy');
 });
 

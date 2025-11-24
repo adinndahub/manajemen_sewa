@@ -70,9 +70,10 @@ class RentersController extends Controller
         return redirect()->route('renters')->with('success', 'Renter berhasil diperbarui.');
     }
 
-    public function destroy(Renter $renter)
+    public function destroy($id)
     {
+        $renter = Renter::FindOrFail($id);
         $renter->delete();
-        return redirect()->route('admin.renters.index')->with('success', 'Renter berhasil dihapus.');
+        return redirect()->route('renters')->with('success', 'Renter berhasil dihapus.');
     }
 }

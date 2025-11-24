@@ -44,7 +44,16 @@
                                 <a href="{{ route('rentersEdit', $renter->id) }}" class="btn btn-warning btn-sm mb-1">
                                     <i class="fas fa-edit"></i>
                                 </a>
-
+                                <button class="btn btn-info btn-sm mb-1" data-toggle="modal" data-target="#modalRenterShow{{ $renter->id }}">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <button 
+                                    class="btn btn-sm btn-danger mb-1"
+                                    data-toggle="modal" 
+                                    data-target="#deleteRenterModal{{ $renter->id }}">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                                @include('admin/renters/modal')
                             </td>
                         </tr>
                     @empty
