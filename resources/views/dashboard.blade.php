@@ -14,8 +14,8 @@
                         <div class="row no-gutters align-items-center">
                             <div class="col mr-2">
                                 <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
-                                    Total User</div>
-                                <div class="h5 mb-0 font-weight-bold text-gray-800">3</div>
+                                    Total Renters</div>
+                                <div class="h5 mb-0 font-weight-bold text-gray-800">{{$totalRenters}}</div>
                             </div>
                             <div class="col-auto">
                                 <i class="fas fa-user fa-2x text-gray-300"></i>
@@ -33,7 +33,7 @@
                             <div class="col mr-2">
                                 <div class="text-xs font-weight-bold text-warning text-uppercase mb-1">
                                     Total Tenant</div>
-                                <div class="h5 mb-0 font-weight-bold text-gray-800">6</div>
+                                <div class="h5 mb-0 font-weight-bold text-gray-800">{{$totalTenants}}</div>
                             </div>
                             <div class="col-auto">
                                 <i class="fas fa-building fa-2x text-gray-300"></i>
@@ -51,7 +51,7 @@
                             <div class="col mr-2">
                                 <div class="text-xs font-weight-bold text-danger text-uppercase mb-1">
                                     Total Property</div>
-                                <div class="h5 mb-0 font-weight-bold text-gray-800">2</div>
+                                <div class="h5 mb-0 font-weight-bold text-gray-800">{{$totalProperty}}</div>
                             </div>
                             <div class="col-auto">
                                 <i class="fas fa-home fa-2x text-gray-300"></i>
