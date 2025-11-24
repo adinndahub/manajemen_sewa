@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\BillController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\RentersController;
 use App\Http\Controllers\PropertyController;
@@ -45,5 +46,8 @@ Route::middleware('checkLogin')->group(function(){
     Route::get('renters/edit/{id}', [RentersController::class, 'edit'])->name('rentersEdit');
     Route::post('renters/update/{id}', [RentersController::class, 'update'])->name('rentersUpdate');
     Route::delete('renters/destroy/{id}', [RentersController::class, 'destroy'])->name('rentersDestroy');
+
+    // bills
+    Route::get('bills', [BillController::class, 'index'])->name('bills');
 });
 

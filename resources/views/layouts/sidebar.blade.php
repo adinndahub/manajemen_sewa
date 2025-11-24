@@ -50,7 +50,7 @@
     </li>
 
     <!-- Nav Item - Transaksi -->
-    <li class="nav-item {{ Request::is('transaksi*') ? 'active' : '' }}">
+    <li class="nav-item {{ Request::is('transaksi') ? 'active' : '' }}">
         <a class="nav-link" href="#">
             <i class="fas fa-money-bill-wave"></i>
             <span>Transaction</span>
@@ -58,8 +58,8 @@
     </li>
 
     <!-- Nav Item - Bills -->
-    <li class="nav-item {{ Request::is('transaksi*') ? 'active' : '' }}">
-        <a class="nav-link" href="#">
+    <li class="nav-item {{ Request::is('bills') ? 'active' : '' }}">
+        <a class="nav-link" href="{{ route('bills') }}">
             <i class="fas fa-file-invoice"></i>
             <span>Bills</span>
         </a>
