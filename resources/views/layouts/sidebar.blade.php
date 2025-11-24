@@ -83,8 +83,8 @@
         <div id="collapseReport" class="collapse" aria-labelledby="headingReport" data-parent="#accordionSidebar">
             <div class="bg-white py-2 collapse-inner rounded">
                 <h6 class="collapse-header">Kelola Laporan:</h6>
-                <a class="collapse-item" href="#">Laporan Transaksi</a>
-                <a class="collapse-item" href="#">Laporan Property</a>
+                <a class="collapse-item" href="{{ route('report_transaction') }}">Laporan Transaksi</a>
+                <a class="collapse-item" href="{{ route('report_property') }}">Laporan Property</a>
             </div>
         </div>
     </li>
