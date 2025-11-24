@@ -6,6 +6,7 @@ use App\Models\Renter;
 use App\Models\User;
 use App\Models\Property;
 use Illuminate\Http\Request;
+use App\Http\Controllers\Controller;
 
 class RentersController extends Controller
 {
@@ -52,7 +53,7 @@ class RentersController extends Controller
         return view('admin.renters.edit', compact('renter', 'users', 'properties', 'title'));
     }
 
-    public function update(Request $request, Renter $renter)
+    public function update(Request $request, $id)
     {
         $request->validate([
             'user_id' => 'required',
@@ -64,6 +65,7 @@ class RentersController extends Controller
             'end_date' => 'nullable|date|after_or_equal:start_date',
         ]);
 
+        $renter = Renter::findOrFail($id);
         $renter->update($request->all());
         return redirect()->route('renters')->with('success', 'Renter berhasil diperbarui.');
     }
